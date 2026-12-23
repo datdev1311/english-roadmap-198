@@ -6,7 +6,7 @@ import { apiClient } from "../lib/apiClient";
 
 export function AdminDashboardPage() {
   useLevelThemeAndSeo(null, {
-    title: "Admin CMS — Quản Lý 198 Bài Học & Leads | English Roadmap 198",
+    title: "Admin CMS — Quản Lý 198 Bài Học & Leads | English4You",
     desc: "Cập nhật link YouTube, TikTok, Facebook Reels, PDF và xuất danh sách học viên đăng ký.",
   });
 
@@ -99,7 +99,7 @@ export function AdminDashboardPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `english-roadmap-leads-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `english4you-leads-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   }

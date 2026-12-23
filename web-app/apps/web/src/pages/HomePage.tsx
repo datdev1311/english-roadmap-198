@@ -15,7 +15,7 @@ const HOME_FAQS = [
 
 export function HomePage() {
   useLevelThemeAndSeo(null, {
-    title: "English Roadmap 198 — Lộ Trình Tự Học Tiếng Anh Cho Người Mất Gốc (6 Cấp Độ)",
+    title: "English4You — Lộ Trình Tự Học Tiếng Anh Cho Người Mất Gốc (6 Cấp Độ)",
     desc: "Lộ trình 198 ngày bám sát trọn bộ 6 cuốn Oxford New English File từ A0 đến C1.",
   });
 

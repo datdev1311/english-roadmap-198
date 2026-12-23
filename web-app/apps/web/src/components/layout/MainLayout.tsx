@@ -31,12 +31,12 @@ export function MainLayout() {
                 <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(15,23,42,0.04)]">
                   <div className="w-full flex h-[68px] items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
                     <Link to="/" className="flex shrink-0 items-center gap-3 font-display font-bold text-slate-900 whitespace-nowrap group">
-                      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-primary text-sm font-extrabold text-white shadow-md transition group-hover:scale-105">
-                        EN
+                      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-primary text-xs font-extrabold text-white shadow-md transition group-hover:scale-105">
+                        E4Y
                       </span>
                       <div className="leading-tight">
                         <span className="block text-[16px] sm:text-[17px] font-extrabold tracking-tight text-slate-900">
-                          English Roadmap <span className="text-brand-primary">198</span>
+                          English<span className="text-brand-primary">4You</span>
                         </span>
                         <span className="hidden sm:block text-[10.5px] font-semibold uppercase tracking-wider text-slate-400">
                           Oxford 6 Levels • A0 → C1
@@ -62,13 +62,6 @@ export function MainLayout() {
                       </nav>
 
                       <div className="flex shrink-0 items-center gap-2.5 whitespace-nowrap">
-                        <Link
-                          to="/admin"
-                          className="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-600 shadow-xs hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900 whitespace-nowrap transition"
-                        >
-                          <span>⚙️</span>
-                          <span>CMS Admin</span>
-                        </Link>
                         <a
                           href="#dang-ky"
                           className="btn-brand inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold whitespace-nowrap"
@@ -88,10 +81,10 @@ export function MainLayout() {
                     <div className="w-full flex flex-wrap items-center justify-between gap-6 px-5 sm:px-8 lg:px-12">
                       <div>
                           <div className="flex items-center gap-2.5 font-display font-bold text-white mb-2">
-                            <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-primary text-xs font-extrabold">
-                              EN
+                            <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-primary text-[11px] font-extrabold">
+                              E4Y
                             </span>
-                            <span className="text-base">English Roadmap 198</span>
+                            <span className="text-base">English4You</span>
                           </div>
                           <p className="text-sm text-slate-400">
                             ReactJS + Node.js + Supabase • Hệ sinh thái 6 cấp độ chuẩn Oxford New English File (198 bài học).
@@ -107,12 +100,6 @@ export function MainLayout() {
                               {item.label}
                             </Link>
                           ))}
-                            <Link
-                              to="/admin"
-                              className="rounded-xl border border-amber-400/20 bg-amber-400/10 px-3.5 py-2 text-amber-300 hover:bg-amber-400 hover:text-slate-950 transition"
-                            >
-                              ⚙️ Admin CMS
-                            </Link>
                         </div>
                       </div>
                   </footer>

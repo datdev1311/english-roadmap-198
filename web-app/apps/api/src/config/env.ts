@@ -1,5 +1,10 @@
-import "dotenv/config";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import dotenv from "dotenv";
 import { z } from "zod";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+dotenv.config({ path: path.resolve(__dirname, "../../.env") });
 
 const envSchema = z.object({
   NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
@@ -7,7 +12,7 @@ const envSchema = z.object({
   CORS_ORIGIN: z.string().default("http://localhost:5173"),
   SUPABASE_URL: z.string().url(),
   SUPABASE_PUBLISHABLE_KEY: z.string().min(10),
-  SUPABASE_SECRET_KEY: z.string().optional().default(""),
+  SUPABASE_SECRET_KEY: z.string().trim().optional().default(""),
   ADMIN_API_KEY: z.string().min(8).default("english-roadmap-admin-2026"),
   LEAD_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(15),
   LEAD_RATE_LIMIT_WINDOW_MIN: z.coerce.number().int().positive().default(15),

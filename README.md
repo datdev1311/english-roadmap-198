@@ -1,4 +1,4 @@
-# English Roadmap 198 — Hệ Sinh Thái Học Tiếng Anh Cho Người Mất Gốc (6 Cấp Độ)
+# English4You — Hệ Sinh Thái Học Tiếng Anh Cho Người Mất Gốc (6 Cấp Độ)
 
 Hệ sinh thái nội dung & nền tảng tự học Tiếng Anh 6 cấp độ (**198 bài học** chuẩn Oxford *New English File*, từ A0 Beginner → C1 Advanced), tích hợp **ReactJS + Node.js + Supabase** cùng bộ khung sản xuất nội dung đa kênh (**YouTube, TikTok, Facebook Reels & Lead Magnet PDF**).
 

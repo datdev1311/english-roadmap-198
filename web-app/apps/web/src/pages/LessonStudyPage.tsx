@@ -105,15 +105,15 @@ return (
                       ▶
                     </div>
                     <h2 className="font-display text-xl sm:text-2xl font-bold mb-2">
-                      Video Bài Giảng YouTube ({lesson.lead_code}) Sẵn Sàng Nhúng
+                      Video Bài Giảng YouTube ({lesson.lead_code}) Sắp Ra Mắt
                     </h2>
                     <p className="max-w-lg text-sm text-white/80 mb-6 leading-relaxed">
-                      Chưa có link YouTube cho bài này trên Supabase. Vào trang <strong>Admin CMS (/admin)</strong> để dán link YouTube/TikTok/FB Reels/PDF — trình phát sẽ hiện ngay tại đây!
+                      Video bài giảng chi tiết cho bài học này đang được biên tập. Bạn có thể học trước phần tóm tắt Ngữ pháp – Từ vựng – Phát âm bên cạnh hoặc đăng ký nhận thông báo ngay khi phát sóng!
                     </p>
                     <div className="flex flex-wrap justify-center gap-3">
-                      <Link to="/admin" className="rounded-xl bg-amber-400 px-5 py-3 text-sm font-extrabold text-slate-950 shadow hover:bg-amber-300 transition">
-                        ⚙️ Dán Link Video Tại /admin
-                      </Link>
+                      <a href="#dang-ky" className="rounded-xl bg-amber-400 px-5 py-3 text-sm font-extrabold text-slate-950 shadow hover:bg-amber-300 transition">
+                        🎁 Nhận Thông Báo &amp; Tài Liệu Bài {lesson.lead_code}
+                      </a>
                       {resolvedPdfUrl && (
                         <a
                           href={resolvedPdfUrl}
@@ -172,7 +172,7 @@ return (
                                             )}
                                             {!resolvedPdfUrl && !lesson.youtube_url && !lesson.tiktok_url && !lesson.fb_reels_url && (
                                               <span className="text-xs text-slate-600">
-                                                Chưa gắn link media — cập nhật tại <Link to="/admin" className="underline font-bold text-brand-primary">/admin</Link>.
+                                                Học liệu video &amp; PDF đang được cập nhật — đăng ký bên dưới để nhận trọn bộ miễn phí.
                                               </span>
                                             )}
                                           </div>

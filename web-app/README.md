@@ -1,4 +1,4 @@
-# English Roadmap 198 — Full-Stack ReactJS + Node.js + Supabase
+# English4You — Full-Stack ReactJS + Node.js + Supabase
 
 Monorepo hệ sinh thái tự học Tiếng Anh 6 cấp độ (**198 bài học** chuẩn Oxford *New English File*, từ A0 Beginner → C1 Advanced).
 

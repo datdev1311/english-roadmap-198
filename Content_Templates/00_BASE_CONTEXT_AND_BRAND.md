@@ -10,7 +10,7 @@
 
 | Biến (Placeholder) | Giá trị mặc định (Sửa theo thương hiệu thật của bạn) |
 | :--- | :--- |
-| `{{BRAND_NAME}}` | English Roadmap 198 |
+| `{{BRAND_NAME}}` | English4You |
 | `{{HOST_NAME}}` | `[Tên MC / Giáo viên]` |
 | `{{SERIES_NAME}}` | Lộ Trình 198 Ngày Tự Học Tiếng Anh Từ Mất Gốc (A0 → C1) |
 | `{{CURRICULUM_NAME}}` | Oxford *New English File* (6 Cấp độ — Student's Book + Workbook + Audio CD) |

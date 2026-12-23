@@ -3,7 +3,7 @@ import { QuizEngine } from "../components/quiz/QuizEngine";
 
 export function PlacementTestPage() {
   useLevelThemeAndSeo(null, {
-    title: "Test Trình Độ Tiếng Anh Nhanh (A0 → C1) — English Roadmap 198",
+    title: "Test Trình Độ Tiếng Anh Nhanh (A0 → C1) — English4You",
     desc: "6 câu hỏi trắc nghiệm chuẩn Oxford giúp bạn biết chính xác mình nên bắt đầu từ Level mấy trong lộ trình 6 cấp độ.",
   });
 
