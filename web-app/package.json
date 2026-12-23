@@ -1,0 +1,21 @@
+{
+  "name": "english-roadmap-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm run dev -w @english/api\" \"npm run dev -w @english/web\"",
+    "dev:api": "npm run dev -w @english/api",
+    "dev:web": "npm run dev -w @english/web",
+    "build": "npm run build -w @english/shared && npm run build -w @english/api && npm run build -w @english/web",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2",
+    "typescript": "5.8.3"
+  }
+}

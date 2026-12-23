@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Đang chuyển hướng tới /level/beginner...</title>
+  <script>
+    const q = window.location.search || "";
+    if (window.location.protocol === "file:") {
+      window.location.replace("index.html" + q + "#/level/beginner");
+    } else {
+      window.location.replace("/level/beginner" + q);
+    }
+  </script>
+</head>
+<body>
+  <p>Đang chuyển hướng tới <a href="index.html#/level/beginner">/level/beginner</a>...</p>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Exclude copyrighted Oxford New English File PDFs, Audio CDs & MultiROMs (~3.46 GB)
+1.BEGINNER/
+2.ELEMENTARY/
+3.PRE-INTERMEDIATE/
+4.INTERMEDIATE/
+5.UPPER-INTERMEDIATE/
+6.ADVANCED/
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+coverage/
+
+# Environment & Secrets (NEVER commit secrets!)
+.env
+.env.local
+.env.*.local
+apps/api/.env
+apps/web/.env
+web-app/apps/api/.env
+web-app/apps/web/.env
+
+# OS & Logs & Build cache
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+

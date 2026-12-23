@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Đang chuyển hướng tới /level/elementary...</title>
+  <script>
+    const q = window.location.search || "";
+    if (window.location.protocol === "file:") {
+      window.location.replace("index.html" + q + "#/level/elementary");
+    } else {
+      window.location.replace("/level/elementary" + q);
+    }
+  </script>
+</head>
+<body>
+  <p>Đang chuyển hướng tới <a href="index.html#/level/elementary">/level/elementary</a>...</p>
+</body>
+</html>

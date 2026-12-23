@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0f766e;
+  --primary-dark: #115e59;
+  --primary-soft: #f0fdfa;
+  --level-border: #99f6e4;
+  --hero-grad: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+  --font-display: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Brand Gradient & Color Utilities */
+.bg-brand-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+}
+
+.bg-brand-soft {
+  background-color: var(--primary-soft);
+}
+
+.bg-brand-hero {
+  background: var(--hero-grad);
+  position: relative;
+}
+
+.text-brand-primary {
+  color: var(--primary);
+}
+
+.border-brand-soft {
+  border-color: var(--level-border);
+}
+
+.border-brand-primary {
+  border-color: var(--primary);
+}
+
+.accent-brand {
+  accent-color: var(--primary);
+}
+
+/* Soft ambient glow behind Hero sections */
+.hero-mesh {
+  background-image:
+    radial-gradient(ellipse 65% 55% at 15% 0%, color-mix(in srgb, var(--primary) 13%, transparent), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 88% 12%, color-mix(in srgb, var(--primary) 9%, transparent), transparent 70%);
+}
+
+/* Premium Layered Card Surfaces */
+.surface-card {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 1.25rem;
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 8px 24px -6px rgba(15, 23, 42, 0.07);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease;
+}
+
+.surface-card-hover:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--primary) 45%, #e2e8f0);
+  box-shadow:
+    0 4px 10px rgba(15, 23, 42, 0.05),
+    0 20px 38px -12px color-mix(in srgb, var(--primary) 18%, rgba(15, 23, 42, 0.14));
+}
+
+.surface-elevated {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  border-radius: 1.5rem;
+  box-shadow:
+    0 2px 4px rgba(15, 23, 42, 0.04),
+    0 20px 48px -14px rgba(15, 23, 42, 0.13);
+}
+
+.btn-brand {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 20px -6px color-mix(in srgb, var(--primary) 55%, transparent);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.btn-brand:hover {
+  transform: translateY(-1.5px);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 26px -6px color-mix(in srgb, var(--primary) 65%, transparent);
+}
+
+/* Lesson Card with Left Accent Bar */
+.lesson-tile {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.125rem;
+  box-shadow: 0 2px 8px -2px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.lesson-tile::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--tile-accent, var(--primary));
+  opacity: 0.85;
+  transition: width 0.2s ease;
+}
+
+.lesson-tile:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--primary) 45%, #cbd5e1);
+  box-shadow: 0 14px 28px -10px rgba(15, 23, 42, 0.12);
+}
+
+.lesson-tile.is-done {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 70%);
+  border-color: #86efac;
+}
+
+.lesson-tile.is-done::before {
+  background: #16a34a;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

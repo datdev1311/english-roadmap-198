@@ -1,0 +1,9 @@
+/level-1-beginner.html          /level/beginner             301
+/level-2-elementary.html        /level/elementary           301
+/level-3-pre-intermediate.html  /level/pre-intermediate     301
+/level-4-intermediate.html      /level/intermediate         301
+/level-5-upper-intermediate.html /level/upper-intermediate  301
+/level-6-advanced.html          /level/advanced             301
+/level/*                        /index.html                 200
+/*                              /index.html                 200
+

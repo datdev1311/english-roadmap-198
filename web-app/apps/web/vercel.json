@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    { "source": "/level-1-beginner.html", "destination": "/level/beginner", "permanent": true },
+    { "source": "/level-2-elementary.html", "destination": "/level/elementary", "permanent": true },
+    { "source": "/level-3-pre-intermediate.html", "destination": "/level/pre-intermediate", "permanent": true },
+    { "source": "/level-4-intermediate.html", "destination": "/level/intermediate", "permanent": true },
+    { "source": "/level-5-upper-intermediate.html", "destination": "/level/upper-intermediate", "permanent": true },
+    { "source": "/level-6-advanced.html", "destination": "/level/advanced", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/((?!api/|materials/|assets/|.*\\.[a-zA-Z0-9]+$).*)", "destination": "/index.html" }
+  ]
+}
+

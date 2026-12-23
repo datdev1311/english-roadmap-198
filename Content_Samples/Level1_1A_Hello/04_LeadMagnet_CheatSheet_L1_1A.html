@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheat-Sheet L1-1A: Hello! — Lộ Trình Tiếng Anh Mất Gốc (198 Ngày)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-light: #f0fdfa;
+      --navy: #0f172a;
+      --slate: #475569;
+      --border: #cbd5e1;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --success: #15803d;
+      --success-bg: #f0fdf4;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: #e2e8f0;
+      color: var(--navy);
+      padding: 24px 12px;
+      line-height: 1.45;
+      font-size: 13px;
+    }
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+    }
+    .toolbar span { font-size: 13px; color: var(--slate); font-weight: 500; }
+    .btn-print {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 13px;
+    }
+    .btn-print:hover { background: #115e59; }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 14mm 15mm;
+      border-radius: 6px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .header {
+      background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 5px;
+    }
+    .header h1 { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+    .header p { font-size: 12px; opacity: 0.92; margin-top: 3px; }
+    .code-box {
+      background: #fff;
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-align: center;
+      min-width: 96px;
+    }
+    .code-box small { display: block; font-size: 10px; color: var(--slate); font-weight: 700; text-transform: uppercase; }
+    .code-box strong { font-size: 18px; color: var(--primary); font-weight: 800; }
+
+    .section {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+    .section-head {
+      background: var(--primary-light);
+      border-bottom: 1px solid #99f6e4;
+      padding: 7px 12px;
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--primary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .section-body { padding: 10px 12px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { border: 1px solid #e2e8f0; padding: 5px 8px; text-align: left; }
+    th { background: #f8fafc; font-weight: 700; color: var(--navy); }
+    .ipa { font-family: 'Segoe UI', Arial, sans-serif; color: #0369a1; font-weight: 600; }
+
+    .alert-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 7px;
+      background: var(--danger-bg);
+      border-left: 4px solid var(--danger);
+      font-size: 12px;
+    }
+    .alert-box strong { color: var(--danger); }
+    .tip-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 7px;
+      background: var(--amber-bg);
+      border-left: 4px solid #f59e0b;
+      font-size: 12px;
+    }
+    .tip-box strong { color: var(--amber); }
+
+    .pron-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
+    .pron-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 7px;
+      padding: 7px 9px;
+    }
+    .pron-card .sym { font-size: 15px; font-weight: 800; color: var(--primary); }
+    .pron-card .desc { font-size: 11px; color: var(--slate); margin: 2px 0 4px; }
+    .pron-card .ex { font-size: 12px; font-weight: 600; color: var(--navy); }
+
+    .quiz-list { padding-left: 18px; font-size: 12.5px; }
+    .quiz-list li { margin-bottom: 5px; }
+    .answers {
+      margin-top: 8px;
+      padding: 6px 10px;
+      background: var(--success-bg);
+      border-radius: 6px;
+      border: 1px dashed #86efac;
+      font-size: 11.5px;
+      color: var(--success);
+    }
+    .footer {
+      margin-top: auto;
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--slate);
+    }
+    .footer strong { color: var(--navy); }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; border-radius: 0; width: 100%; min-height: auto; padding: 10mm 12mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>📄 Bản mẫu Lead Magnet 1 trang A4 (Bài 01/198) — Nhấn nút bên phải để lưu thành file <strong>PDF</strong> tặng học viên.</span>
+    <button class="btn-print" onclick="window.print()">🖨️ Xuất / In PDF A4</button>
+  </div>
+
+  <div class="page">
+    <div class="header">
+      <div>
+        <div class="badge">LEVEL 1: BEGINNER (A0 → A1) • NGÀY 001 / 198</div>
+        <h1>BÀI 1A: HELLO! — Chào Hỏi & Động Từ To Be (I / You)</h1>
+        <p>Giáo trình gốc: Oxford New English File Beginner Student's Book (Trang 4–5 & Grammar Bank p.88)</p>
+      </div>
+      <div class="code-box">
+        <small>Mã tài liệu</small>
+        <strong>L1-1A</strong>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <span>1. NGỮ PHÁP CỐT LÕI: ĐỘNG TỪ TO BE VỚI I &amp; YOU</span>
+        <span>⏱️ Học trong 5 phút</span>
+      </div>
+      <div class="section-body">
+        <table>
+          <thead>
+            <tr>
+              <th>Dạng câu</th>
+              <th>Đầy đủ (Full)</th>
+              <th>Nói tắt (Contraction)</th>
+              <th>Ví dụ thực tế trong sách (Trang 4)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Khẳng định (+)</strong></td>
+              <td>I am / You are</td>
+              <td><strong>I'm</strong> / <strong>You're</strong></td>
+              <td><strong>I'm</strong> Tom King. / <strong>You're</strong> in room 2.</td>
+            </tr>
+            <tr>
+              <td><strong>Phủ định (-)</strong></td>
+              <td>I am not / You are not</td>
+              <td><strong>I'm not</strong> / <strong>You aren't</strong></td>
+              <td><strong>I'm not</strong> Tom Banks. / <strong>You aren't</strong> late.</td>
+            </tr>
+            <tr>
+              <td><strong>Câu hỏi (?)</strong></td>
+              <td><strong>Am I</strong>...? / <strong>Are you</strong>...?</td>
+              <td>Trả lời: Yes, I am. / No, I'm not.</td>
+              <td><strong>Are you</strong> Tom? — Yes, I am. / <strong>Am I</strong> late? — Yes, you are.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="alert-box">
+          <strong>⚠️ BẪY NGƯỜI VIỆT CỰC HAY SAI:</strong> (1) Quên động từ be: <em>I Tom ❌</em> → <strong>I'm Tom ✅</strong>. (2) Viết tắt trong câu trả lời ngắn có <em>Yes</em>: <em>Yes, I'm. ❌</em> → <strong>Yes, I am. ✅</strong> | <em>Yes, you're. ❌</em> → <strong>Yes, you are. ✅</strong>.
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="section">
+        <div class="section-head"><span>2. TỪ VỰNG: SỐ ĐẾM 0–10</span><span>p.5 &amp; p.102</span></div>
+        <div class="section-body">
+          <table>
+            <thead><tr><th>Số</th><th>Tiếng Anh</th><th>Phiên âm IPA</th><th>Lưu ý phát âm</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td><strong>zero / oh</strong></td><td class="ipa">/ˈzɪərəʊ/ - /əʊ/</td><td>Đọc số phòng/ĐT hay dùng <em>oh</em></td></tr>
+              <tr><td>1 – 2</td><td><strong>one / two</strong></td><td class="ipa">/wʌn/ - /tuː/</td><td>one đọc "oăn", không "oan"</td></tr>
+              <tr><td>3</td><td><strong>three</strong></td><td class="ipa">/θriː/</td><td>Đặt đầu lưỡi giữa 2 răng thổi hơi</td></tr>
+              <tr><td>4 – 5</td><td><strong>four / five</strong></td><td class="ipa">/fɔː/ - /faɪv/</td><td>Nhớ âm đuôi <strong>/v/</strong> ở <em>five</em></td></tr>
+              <tr><td>6</td><td><strong>six</strong></td><td class="ipa">/sɪks/</td><td>Bật đủ âm đuôi <strong>/ks/</strong></td></tr>
+              <tr><td>7 – 8</td><td><strong>seven / eight</strong></td><td class="ipa">/ˈsevn/ - /eɪt/</td><td>Bật nhẹ âm <strong>/t/</strong> ở <em>eight</em></td></tr>
+              <tr><td>9 – 10</td><td><strong>nine / ten</strong></td><td class="ipa">/naɪn/ - /ten/</td><td>Âm mũi <strong>/n/</strong> rõ cuối từ</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head"><span>3. CỤM GIAO TIẾP SỐNG CÒN</span><span>Trang 4–5</span></div>
+        <div class="section-body">
+          <table>
+            <thead><tr><th>Mẫu câu</th><th>Nghĩa &amp; Cách dùng</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Hi / Hello, I'm...</strong></td><td>Chào thân mật / lịch sự</td></tr>
+              <tr><td><strong>What's your name?</strong></td><td>Bạn tên là gì?</td></tr>
+              <tr><td><strong>Nice to meet you.</strong></td><td>Rất vui được gặp bạn</td></tr>
+              <tr><td><strong>Excuse me.</strong></td><td>Xin phép / Làm phiền chút</td></tr>
+              <tr><td><strong>OK. Thank you.</strong></td><td>Vâng, cảm ơn bạn</td></tr>
+              <tr><td><strong>Am I late?</strong></td><td>Tôi có bị muộn không?</td></tr>
+            </tbody>
+          </table>
+          <div class="tip-box">
+            <strong>💡 PHÂN BIỆT 2 SẮC THÁI "SORRY":</strong><br/>
+            • <strong>Sorry? ↗</strong> (lên giọng): "Xin lỗi, bạn nói lại được không?"<br/>
+            • <strong>Sorry! ↘</strong> (xuống giọng): "Tôi xin lỗi!" (khi có lỗi/đi muộn).
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <span>4. PHÁT ÂM CHUẨN OXFORD: TRỌNG ÂM 2 ÂM TIẾT &amp; 3 ÂM IPA</span>
+        <span>Audio CD1: Track 1.9 – 1.11</span>
+      </div>
+      <div class="section-body">
+        <div><strong>⭐ Trọng âm 2 âm tiết:</strong> <strong>COF</strong>-fee • <strong>PHO</strong>-to • <strong>E</strong>-mail • <strong>TA</strong>-xi • <strong>ho-<u>TEL</u></strong> <em>(Nhấn âm 2 — Đừng đọc "Hô-teo"!)</em></div>
+        <div class="pron-grid">
+          <div class="pron-card">
+            <div class="sym">/h/</div>
+            <div class="desc">Thổi hơi nhẹ từ họng</div>
+            <div class="ex">hello, hi, Harry, hotel</div>
+          </div>
+          <div class="pron-card">
+            <div class="sym">/əʊ/</div>
+            <div class="desc">Âm đôi ơ → u tròn môi</div>
+            <div class="ex">no, OK, hello, hotel</div>
+          </div>
+          <div class="pron-card">
+            <div class="sym">/ɒ/</div>
+            <div class="desc">Âm "o" ngắn, thả lỏng</div>
+            <div class="ex">not, sorry, coffee, Molly</div>
+          </div>
+        </div>
+        <div style="margin-top:7px; font-size:12px;">
+          <strong>🗣️ 3 Câu luyện Shadowing mỗi tối (đọc to 3 lần):</strong>
+          <em>(1) Hello. Harry's Hotel. &nbsp;|&nbsp; (2) Oh no! The phone! &nbsp;|&nbsp; (3) Are you Molly? No, sorry, I'm not.</em>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <span>5. MINI WORKBOOK — 5 CÂU TỰ KIỂM TRA NHANH</span>
+        <span>Tự làm trong 2 phút</span>
+      </div>
+      <div class="section-body">
+        <ol class="quiz-list">
+          <li>Điền động từ <em>be</em> phù hợp: "Hello! I _____ Minh. _____ you Anna?"</li>
+          <li>Chọn câu trả lời đúng cho câu hỏi <em>"Are you in room 2?"</em>: &nbsp; A. Yes, I'm. &nbsp;|&nbsp; B. Yes, I am.</li>
+          <li>Viết dạng nói tắt (contraction): <em>You are not late.</em> → ______________________</li>
+          <li>Dịch sang tiếng Anh: <em>"Xin lỗi, bạn nói lại được không? Tôi không phải Tom."</em> → ______________________</li>
+          <li>Gạch chân âm tiết được nhấn trọng âm của từ: <strong>hotel</strong> và <strong>coffee</strong>.</li>
+        </ol>
+        <div class="answers">
+          <strong>✅ ĐÁP ÁN:</strong> (1) am / 'm — Are &nbsp;|&nbsp; (2) B. Yes, I am. &nbsp;|&nbsp; (3) You aren't late. &nbsp;|&nbsp; (4) Sorry? I'm not Tom. &nbsp;|&nbsp; (5) ho<strong><u>tel</u></strong> — <strong><u>cof</u></strong>fee.
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div><strong>LỘ TRÌNH TỰ HỌC TIẾNG ANH 6 CẤP ĐỘ (198 NGÀY)</strong> • Chuẩn Oxford New English File</div>
+      <div>🎥 Xem bài giảng full 15 phút trên YouTube &nbsp;|&nbsp; ⏭️ Bài tiếp theo: <strong>1B — Where are you from?</strong></div>
+    </div>
+  </div>
+</body>
+</html>
+
